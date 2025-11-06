@@ -16,38 +16,39 @@
 		<meta name="theme-color" content="#030712" />
 
 		<title>To-Do List - Manage Your Tasks with TailwindCSS</title>
+		<link rel="shortcut icon" href="public/favicon.ico" type="image/x-icon" />
 		<link rel="stylesheet" href="css/styles.css" />
 	</head>
-	<body class="relative flex min-h-screen items-center justify-center bg-linear-to-br from-gray-950 via-gray-900 to-gray-950 p-6">
+	<body class="relative flex min-h-screen items-center justify-center bg-linear-to-br from-gray-950 via-gray-900 to-gray-950 p-3 sm:p-4 md:p-6">
 		<!-- Decorative Background Elements -->
 		<div class="pointer-events-none absolute inset-0 overflow-hidden">
-			<div class="absolute -left-20 -top-20 h-72 w-72 rounded-full bg-fuchsia-500/20 blur-3xl"></div>
-			<div class="absolute -bottom-20 -right-20 h-72 w-72 rounded-full bg-purple-500/20 blur-3xl"></div>
-			<div class="absolute left-1/2 top-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-blue-500/10 blur-3xl"></div>
+			<div class="absolute -left-32 -top-32 h-48 w-48 rounded-full bg-fuchsia-500/20 blur-3xl sm:-left-20 sm:-top-20 sm:h-72 sm:w-72"></div>
+			<div class="absolute -bottom-32 -right-32 h-48 w-48 rounded-full bg-purple-500/20 blur-3xl sm:-bottom-20 sm:-right-20 sm:h-72 sm:w-72"></div>
+			<div class="absolute left-1/2 top-1/2 h-48 w-48 -translate-x-1/2 -translate-y-1/2 rounded-full bg-blue-500/10 blur-3xl sm:h-72 sm:w-72"></div>
 		</div>
 
-		<main class="relative z-10 flex w-full max-w-2xl flex-col gap-8 rounded-2xl border border-white/10 bg-gray-900/80 p-8 shadow-2xl backdrop-blur-sm">
+		<main class="relative z-10 flex w-full max-w-2xl flex-col gap-5 rounded-xl border border-white/10 bg-gray-900/80 p-4 shadow-2xl backdrop-blur-sm sm:gap-6 sm:rounded-2xl sm:p-6 md:gap-8 md:p-8">
 			<!-- Header -->
-			<header class="flex flex-col gap-3 border-b border-white/10 pb-6">
-				<div class="flex items-center justify-between">
-					<h1 class="bg-linear-to-r from-fuchsia-400 via-purple-400 to-blue-400 bg-clip-text text-4xl font-extrabold text-transparent">¡To-Do List! 📌</h1>
-					<span class="rounded-full bg-fuchsia-500/10 px-3 py-1 text-sm font-semibold text-fuchsia-400 ring-1 ring-fuchsia-500/20"> 3 Tasks </span>
+			<header class="flex flex-col gap-2 border-b border-white/10 pb-4 sm:gap-3 sm:pb-5 md:pb-6">
+				<div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+					<h1 class="bg-linear-to-r from-fuchsia-400 via-purple-400 to-blue-400 bg-clip-text text-2xl font-extrabold text-transparent sm:text-3xl md:text-4xl">¡To-Do List! 📌</h1>
+					<span class="w-max rounded-full bg-fuchsia-500/10 px-3 py-1 text-xs font-semibold text-fuchsia-400 ring-1 ring-fuchsia-500/20 sm:text-sm"> 3 Tasks </span>
 				</div>
-				<p class="text-sm text-gray-400">Organize your day, track your progress</p>
+				<p class="text-xs text-gray-400 sm:text-sm">Organize your day, track your progress</p>
 			</header>
 
 			<!-- Tasks List -->
-			<ul class="flex flex-col gap-4">
+			<ul class="flex flex-col gap-3 sm:gap-4">
 				<!-- Task #1 -->
 				<li
-					class="group flex items-start gap-4 rounded-xl border border-white/5 bg-linear-to-br from-gray-800/50 to-gray-900/50 p-5 transition-all duration-300 hover:border-fuchsia-500/30 hover:shadow-lg hover:shadow-fuchsia-500/10"
+					class="group flex items-start gap-3 rounded-lg border border-white/5 bg-linear-to-br from-gray-800/50 to-gray-900/50 p-3 transition-all duration-300 hover:border-fuchsia-500/30 hover:shadow-lg hover:shadow-fuchsia-500/10 sm:gap-4 sm:rounded-xl sm:p-4 md:p-5"
 				>
 					<!-- Checkbox Icon -->
 					<div class="shrink-0">
 						<div
-							class="flex h-10 w-10 items-center justify-center rounded-lg bg-linear-to-br from-fuchsia-500 to-fuchsia-600 shadow-lg shadow-fuchsia-500/30 transition-transform duration-300 group-hover:scale-110"
+							class="flex h-9 w-9 items-center justify-center rounded-lg bg-linear-to-br from-fuchsia-500 to-fuchsia-600 shadow-lg shadow-fuchsia-500/30 transition-transform duration-300 group-hover:scale-110 sm:h-10 sm:w-10"
 						>
-							<svg viewBox="-32 0 512 512" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-white" aria-hidden="true" focusable="false">
+							<svg viewBox="-32 0 512 512" xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 fill-white sm:h-5 sm:w-5" aria-hidden="true" focusable="false">
 								<path
 									d="M400 64h-48V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H160V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H48C21.49 64 0 85.49 0 112v352c0 26.51 21.49 48 48 48h352c26.51 0 48-21.49 48-48V112c0-26.51-21.49-48-48-48zm-6 400H54a6 6 0 0 1-6-6V160h352v298a6 6 0 0 1-6 6zm-52.849-200.65L198.842 404.519c-4.705 4.667-12.303 4.637-16.971-.068l-75.091-75.699c-4.667-4.705-4.637-12.303.068-16.971l22.719-22.536c4.705-4.667 12.303-4.637 16.97.069l44.104 44.461 111.072-110.181c4.705-4.667 12.303-4.637 16.971.068l22.536 22.718c4.667 4.705 4.636 12.303-.069 16.97z"
 								/>
@@ -55,25 +56,25 @@
 						</div>
 					</div>
 					<!-- Task Content -->
-					<div class="flex flex-1 flex-col gap-2">
-						<div class="flex items-start justify-between gap-3">
-							<h2 class="text-xl font-bold text-white">¡Task to do #1!</h2>
-							<span class="rounded-md bg-fuchsia-500/10 px-2 py-1 text-xs font-medium text-fuchsia-400">High</span>
+					<div class="flex flex-1 flex-col gap-1.5 sm:gap-2">
+						<div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between sm:gap-3">
+							<h2 class="text-lg font-bold text-white sm:text-xl">¡Task to do #1!</h2>
+							<span class="w-max rounded-md bg-fuchsia-500/10 px-2 py-1 text-xs font-medium text-fuchsia-400 sm:shrink-0">High</span>
 						</div>
-						<p class="text-sm leading-relaxed text-gray-400">Here, fully describe the functionality of your task.</p>
+						<p class="text-xs leading-relaxed text-gray-400 sm:text-sm">Here, fully describe the functionality of your task.</p>
 					</div>
 				</li>
 
 				<!-- Task #2 -->
 				<li
-					class="group flex items-start gap-4 rounded-xl border border-white/5 bg-linear-to-br from-gray-800/50 to-gray-900/50 p-5 transition-all duration-300 hover:border-rose-500/30 hover:shadow-lg hover:shadow-rose-500/10"
+					class="group flex items-start gap-3 rounded-lg border border-white/5 bg-linear-to-br from-gray-800/50 to-gray-900/50 p-3 transition-all duration-300 hover:border-rose-500/30 hover:shadow-lg hover:shadow-rose-500/10 sm:gap-4 sm:rounded-xl sm:p-4 md:p-5"
 				>
 					<!-- Checkbox Icon -->
 					<div class="shrink-0">
 						<div
-							class="flex h-10 w-10 items-center justify-center rounded-lg bg-linear-to-br from-rose-500 to-rose-600 shadow-lg shadow-rose-500/30 transition-transform duration-300 group-hover:scale-110"
+							class="flex h-9 w-9 items-center justify-center rounded-lg bg-linear-to-br from-rose-500 to-rose-600 shadow-lg shadow-rose-500/30 transition-transform duration-300 group-hover:scale-110 sm:h-10 sm:w-10"
 						>
-							<svg viewBox="-32 0 512 512" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-white" aria-hidden="true" focusable="false">
+							<svg viewBox="-32 0 512 512" xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 fill-white sm:h-5 sm:w-5" aria-hidden="true" focusable="false">
 								<path
 									d="M400 64h-48V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H160V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H48C21.49 64 0 85.49 0 112v352c0 26.51 21.49 48 48 48h352c26.51 0 48-21.49 48-48V112c0-26.51-21.49-48-48-48zm-6 400H54a6 6 0 0 1-6-6V160h352v298a6 6 0 0 1-6 6zm-52.849-200.65L198.842 404.519c-4.705 4.667-12.303 4.637-16.971-.068l-75.091-75.699c-4.667-4.705-4.637-12.303.068-16.971l22.719-22.536c4.705-4.667 12.303-4.637 16.97.069l44.104 44.461 111.072-110.181c4.705-4.667 12.303-4.637 16.971.068l22.536 22.718c4.667 4.705 4.636 12.303-.069 16.97z"
 								/>
@@ -81,25 +82,25 @@
 						</div>
 					</div>
 					<!-- Task Content -->
-					<div class="flex flex-1 flex-col gap-2">
-						<div class="flex items-start justify-between gap-3">
-							<h2 class="text-xl font-bold text-white">¡Task to do #2!</h2>
-							<span class="rounded-md bg-rose-500/10 px-2 py-1 text-xs font-medium text-rose-400">Medium</span>
+					<div class="flex flex-1 flex-col gap-1.5 sm:gap-2">
+						<div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between sm:gap-3">
+							<h2 class="text-lg font-bold text-white sm:text-xl">¡Task to do #2!</h2>
+							<span class="w-max rounded-md bg-rose-500/10 px-2 py-1 text-xs font-medium text-rose-400 sm:shrink-0">Medium</span>
 						</div>
-						<p class="text-sm leading-relaxed text-gray-400">Here, fully describe the functionality of your task.</p>
+						<p class="text-xs leading-relaxed text-gray-400 sm:text-sm">Here, fully describe the functionality of your task.</p>
 					</div>
 				</li>
 
 				<!-- Task #3 -->
 				<li
-					class="group flex items-start gap-4 rounded-xl border border-white/5 bg-linear-to-br from-gray-800/50 to-gray-900/50 p-5 transition-all duration-300 hover:border-lime-500/30 hover:shadow-lg hover:shadow-lime-500/10"
+					class="group flex items-start gap-3 rounded-lg border border-white/5 bg-linear-to-br from-gray-800/50 to-gray-900/50 p-3 transition-all duration-300 hover:border-lime-500/30 hover:shadow-lg hover:shadow-lime-500/10 sm:gap-4 sm:rounded-xl sm:p-4 md:p-5"
 				>
 					<!-- Checkbox Icon -->
 					<div class="shrink-0">
 						<div
-							class="flex h-10 w-10 items-center justify-center rounded-lg bg-linear-to-br from-lime-500 to-lime-600 shadow-lg shadow-lime-500/30 transition-transform duration-300 group-hover:scale-110"
+							class="flex h-9 w-9 items-center justify-center rounded-lg bg-linear-to-br from-lime-500 to-lime-600 shadow-lg shadow-lime-500/30 transition-transform duration-300 group-hover:scale-110 sm:h-10 sm:w-10"
 						>
-							<svg viewBox="-32 0 512 512" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-white" aria-hidden="true" focusable="false">
+							<svg viewBox="-32 0 512 512" xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 fill-white sm:h-5 sm:w-5" aria-hidden="true" focusable="false">
 								<path
 									d="M400 64h-48V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H160V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H48C21.49 64 0 85.49 0 112v352c0 26.51 21.49 48 48 48h352c26.51 0 48-21.49 48-48V112c0-26.51-21.49-48-48-48zm-6 400H54a6 6 0 0 1-6-6V160h352v298a6 6 0 0 1-6 6zm-52.849-200.65L198.842 404.519c-4.705 4.667-12.303 4.637-16.971-.068l-75.091-75.699c-4.667-4.705-4.637-12.303.068-16.971l22.719-22.536c4.705-4.667 12.303-4.637 16.97.069l44.104 44.461 111.072-110.181c4.705-4.667 12.303-4.637 16.971.068l22.536 22.718c4.667 4.705 4.636 12.303-.069 16.97z"
 								/>
@@ -107,12 +108,12 @@
 						</div>
 					</div>
 					<!-- Task Content -->
-					<div class="flex flex-1 flex-col gap-2">
-						<div class="flex items-start justify-between gap-3">
-							<h2 class="text-xl font-bold text-white">¡Task to do #3!</h2>
-							<span class="rounded-md bg-lime-500/10 px-2 py-1 text-xs font-medium text-lime-400">Low</span>
+					<div class="flex flex-1 flex-col gap-1.5 sm:gap-2">
+						<div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between sm:gap-3">
+							<h2 class="text-lg font-bold text-white sm:text-xl">¡Task to do #3!</h2>
+							<span class="w-max rounded-md bg-lime-500/10 px-2 py-1 text-xs font-medium text-lime-400 sm:shrink-0">Low</span>
 						</div>
-						<p class="text-sm leading-relaxed text-gray-400">Here, fully describe the functionality of your task.</p>
+						<p class="text-xs leading-relaxed text-gray-400 sm:text-sm">Here, fully describe the functionality of your task.</p>
 					</div>
 				</li>
 			</ul>
@@ -120,10 +121,10 @@
 			<!-- Add Task Button -->
 			<button
 				type="button"
-				class="group relative self-end overflow-hidden rounded-lg bg-linear-to-r from-fuchsia-600 to-purple-600 px-6 py-3 font-semibold text-white shadow-sm shadow-fuchsia-500/30 transition-all duration-300 hover:scale-102 hover:shadow-lg hover:shadow-fuchsia-500/40 focus:outline-none focus:ring-2 focus:ring-fuchsia-500 focus:ring-offset-2 focus:ring-offset-gray-900 cursor-pointer"
+				class="group relative w-full self-end overflow-hidden rounded-lg bg-linear-to-r from-fuchsia-600 to-purple-600 px-6 py-3 font-semibold text-white shadow-sm shadow-fuchsia-500/30 transition-all duration-300 hover:scale-102 hover:shadow-lg hover:shadow-fuchsia-500/40 focus:outline-none focus:ring-2 focus:ring-fuchsia-500 focus:ring-offset-2 focus:ring-offset-gray-900 sm:w-auto sm:px-8"
 				aria-label="Add new task"
 			>
-				<span class="relative z-10 flex items-center gap-2">
+				<span class="relative z-10 flex items-center justify-center gap-2">
 					<svg class="h-5 w-5 transition-transform duration-300 group-hover:rotate-90" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
 						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
 					</svg>
