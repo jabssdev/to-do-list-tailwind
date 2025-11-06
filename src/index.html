@@ -3,78 +3,82 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>To-Do List - Tailwind Practice</title>
+		<meta name="description" content="Task list application built with TailwindCSS v4. Organize and manage your daily tasks efficiently." />
+		<meta name="author" content="JabssDev" />
+		<meta name="keywords" content="todo list, task list, tailwind css, productivity, organization" />
+
+		<!-- Open Graph Meta Tags -->
+		<meta property="og:title" content="To-Do List - Manage Your Tasks" />
+		<meta property="og:description" content="Task list application built with TailwindCSS v4" />
+		<meta property="og:type" content="website" />
+
+		<!-- Theme Color for Mobile Browsers -->
+		<meta name="theme-color" content="#030712" />
+
+		<title>To-Do List - Manage Your Tasks with TailwindCSS</title>
 		<link rel="stylesheet" href="css/styles.css" />
 	</head>
 	<body class="bg-gray-950 p-12">
-		<section class="text-white border-2 px-8 py-10 w-max mx-auto rounded-xl">
+		<main class="mx-auto flex w-max flex-col rounded-xl border-2 px-8 py-10 text-white">
 			<!-- Title -->
-			<h2 class="text-3xl font-bold mb-10">¡To-Do List! 👋🏻</h2>
+			<h1 class="mb-10 text-3xl font-bold">¡To-Do List! 👋🏻</h1>
 
-			<section class="grid gap-10">
-				<!-- #region task -->
-				<article class="flex gap-4 items-center">
-					<div class="bg-fuchsia-300 w-max p-2 rounded-sm shadow-md shadow-fuchsia-300/50">
-						<svg viewBox="-32 0 512 512" xmlns="http://www.w3.org/2000/svg" class="fill-fuchsia-900 w-5">
-							<g stroke-width="0"></g>
-							<g stroke-linecap="round" stroke-linejoin="round"></g>
-							<g>
-								<path
-									d="M400 64h-48V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H160V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H48C21.49 64 0 85.49 0 112v352c0 26.51 21.49 48 48 48h352c26.51 0 48-21.49 48-48V112c0-26.51-21.49-48-48-48zm-6 400H54a6 6 0 0 1-6-6V160h352v298a6 6 0 0 1-6 6zm-52.849-200.65L198.842 404.519c-4.705 4.667-12.303 4.637-16.971-.068l-75.091-75.699c-4.667-4.705-4.637-12.303.068-16.971l22.719-22.536c4.705-4.667 12.303-4.637 16.97.069l44.104 44.461 111.072-110.181c4.705-4.667 12.303-4.637 16.971.068l22.536 22.718c4.667 4.705 4.636 12.303-.069 16.97z"
-								></path>
-							</g>
+			<!-- Tasks List -->
+			<ul class="grid gap-10">
+				<!-- Task #1 -->
+				<li class="flex items-center gap-4">
+					<div class="w-max rounded-sm bg-fuchsia-300 p-2 shadow-md shadow-fuchsia-300/50">
+						<svg viewBox="-32 0 512 512" xmlns="http://www.w3.org/2000/svg" class="w-5 fill-fuchsia-900" aria-hidden="true" focusable="false">
+							<path
+								d="M400 64h-48V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H160V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H48C21.49 64 0 85.49 0 112v352c0 26.51 21.49 48 48 48h352c26.51 0 48-21.49 48-48V112c0-26.51-21.49-48-48-48zm-6 400H54a6 6 0 0 1-6-6V160h352v298a6 6 0 0 1-6 6zm-52.849-200.65L198.842 404.519c-4.705 4.667-12.303 4.637-16.971-.068l-75.091-75.699c-4.667-4.705-4.637-12.303.068-16.971l22.719-22.536c4.705-4.667 12.303-4.637 16.97.069l44.104 44.461 111.072-110.181c4.705-4.667 12.303-4.637 16.971.068l22.536 22.718c4.667 4.705 4.636 12.303-.069 16.97z"
+							/>
 						</svg>
 					</div>
-					<article class="grid gap-2">
-						<p class="text-xl font-bold">¡Task to do #1!</p>
-						<p>Here, fully describe the functionality of your task.</p>
-					</article>
-				</article>
-				<!-- #endregion task -->
+					<div class="grid gap-2">
+						<h2 class="text-xl font-bold">¡Task to do #1!</h2>
+						<p class="text-gray-300">Here, fully describe the functionality of your task.</p>
+					</div>
+				</li>
 
-				<!-- #region task -->
-				<article class="flex gap-4 items-center">
-					<div class="bg-rose-300 w-max p-2 rounded-sm shadow-md shadow-rose-300/50">
-						<svg viewBox="-32 0 512 512" xmlns="http://www.w3.org/2000/svg" class="fill-rose-900 w-5">
-							<g stroke-width="0"></g>
-							<g stroke-linecap="round" stroke-linejoin="round"></g>
-							<g>
-								<path
-									d="M400 64h-48V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H160V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H48C21.49 64 0 85.49 0 112v352c0 26.51 21.49 48 48 48h352c26.51 0 48-21.49 48-48V112c0-26.51-21.49-48-48-48zm-6 400H54a6 6 0 0 1-6-6V160h352v298a6 6 0 0 1-6 6zm-52.849-200.65L198.842 404.519c-4.705 4.667-12.303 4.637-16.971-.068l-75.091-75.699c-4.667-4.705-4.637-12.303.068-16.971l22.719-22.536c4.705-4.667 12.303-4.637 16.97.069l44.104 44.461 111.072-110.181c4.705-4.667 12.303-4.637 16.971.068l22.536 22.718c4.667 4.705 4.636 12.303-.069 16.97z"
-								></path>
-							</g>
+				<!-- Task #2 -->
+				<li class="flex items-center gap-4">
+					<div class="w-max rounded-sm bg-rose-300 p-2 shadow-md shadow-rose-300/50">
+						<svg viewBox="-32 0 512 512" xmlns="http://www.w3.org/2000/svg" class="w-5 fill-rose-900" aria-hidden="true" focusable="false">
+							<path
+								d="M400 64h-48V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H160V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H48C21.49 64 0 85.49 0 112v352c0 26.51 21.49 48 48 48h352c26.51 0 48-21.49 48-48V112c0-26.51-21.49-48-48-48zm-6 400H54a6 6 0 0 1-6-6V160h352v298a6 6 0 0 1-6 6zm-52.849-200.65L198.842 404.519c-4.705 4.667-12.303 4.637-16.971-.068l-75.091-75.699c-4.667-4.705-4.637-12.303.068-16.971l22.719-22.536c4.705-4.667 12.303-4.637 16.97.069l44.104 44.461 111.072-110.181c4.705-4.667 12.303-4.637 16.971.068l22.536 22.718c4.667 4.705 4.636 12.303-.069 16.97z"
+							/>
 						</svg>
 					</div>
-					<article class="grid gap-2">
-						<p class="text-xl font-bold">¡Task to do #2!</p>
-						<p>Here, fully describe the functionality of your task.</p>
-					</article>
-				</article>
-				<!-- #endregion task -->
+					<div class="grid gap-2">
+						<h2 class="text-xl font-bold">¡Task to do #2!</h2>
+						<p class="text-gray-300">Here, fully describe the functionality of your task.</p>
+					</div>
+				</li>
 
-				<!-- #region task -->
-				<article class="flex gap-4 items-center">
-					<div class="bg-lime-300 w-max p-2 rounded-sm shadow-md shadow-lime-300/50">
-						<svg viewBox="-32 0 512 512" xmlns="http://www.w3.org/2000/svg" class="fill-lime-900 w-5">
-							<g stroke-width="0"></g>
-							<g stroke-linecap="round" stroke-linejoin="round"></g>
-							<g>
-								<path
-									d="M400 64h-48V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H160V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H48C21.49 64 0 85.49 0 112v352c0 26.51 21.49 48 48 48h352c26.51 0 48-21.49 48-48V112c0-26.51-21.49-48-48-48zm-6 400H54a6 6 0 0 1-6-6V160h352v298a6 6 0 0 1-6 6zm-52.849-200.65L198.842 404.519c-4.705 4.667-12.303 4.637-16.971-.068l-75.091-75.699c-4.667-4.705-4.637-12.303.068-16.971l22.719-22.536c4.705-4.667 12.303-4.637 16.97.069l44.104 44.461 111.072-110.181c4.705-4.667 12.303-4.637 16.971.068l22.536 22.718c4.667 4.705 4.636 12.303-.069 16.97z"
-								></path>
-							</g>
+				<!-- Task #3 -->
+				<li class="flex items-center gap-4">
+					<div class="w-max rounded-sm bg-lime-300 p-2 shadow-md shadow-lime-300/50">
+						<svg viewBox="-32 0 512 512" xmlns="http://www.w3.org/2000/svg" class="w-5 fill-lime-900" aria-hidden="true" focusable="false">
+							<path
+								d="M400 64h-48V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H160V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H48C21.49 64 0 85.49 0 112v352c0 26.51 21.49 48 48 48h352c26.51 0 48-21.49 48-48V112c0-26.51-21.49-48-48-48zm-6 400H54a6 6 0 0 1-6-6V160h352v298a6 6 0 0 1-6 6zm-52.849-200.65L198.842 404.519c-4.705 4.667-12.303 4.637-16.971-.068l-75.091-75.699c-4.667-4.705-4.637-12.303.068-16.971l22.719-22.536c4.705-4.667 12.303-4.637 16.97.069l44.104 44.461 111.072-110.181c4.705-4.667 12.303-4.637 16.971.068l22.536 22.718c4.667 4.705 4.636 12.303-.069 16.97z"
+							/>
 						</svg>
 					</div>
-					<article class="grid gap-2">
-						<p class="text-xl font-bold">¡Task to do #3!</p>
-						<p>Here, fully describe the functionality of your task.</p>
-					</article>
-				</article>
-				<!-- #endregion task -->
+					<div class="grid gap-2">
+						<h2 class="text-xl font-bold">¡Task to do #3!</h2>
+						<p class="text-gray-300">Here, fully describe the functionality of your task.</p>
+					</div>
+				</li>
+			</ul>
 
-				<!-- Add task button -->
-				<a href="javascript:void(0)" class="bg-fuchsia-800 text-white w-max py-2 px-6 rounded-md ml-auto">Add task</a>
-			</section>
-		</section>
+			<!-- Add Task Button -->
+			<button
+				type="button"
+				class="mt-10 w-max self-end rounded-md bg-fuchsia-800 px-6 py-2 text-white hover:bg-fuchsia-700 focus:outline-none focus:ring-2 focus:ring-fuchsia-500 focus:ring-offset-2 focus:ring-offset-gray-950"
+				aria-label="Add new task"
+			>
+				Add task
+			</button>
+		</main>
 	</body>
 </html>
